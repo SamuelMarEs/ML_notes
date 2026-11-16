@@ -101,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "113862d1325c49bd",
@@ -222,6 +223,7 @@
       "bases:Create new base": false
     }
   },
+<<<<<<< HEAD
   "active": "fdca31c9217510e0",
   "lastOpenFiles": [
     "ISLP/Chapter4_Classification/GenerativeModels_Intro.md",
@@ -229,13 +231,24 @@
     "Probabilidad/DesigualdadChabyshev.md",
     "Probabilidad/DesigualdadMarkov.md",
     "ISLP/Chapter3_LinearRegression/OLS.md",
+=======
+  "active": "6d6bf2294d71e353",
+  "lastOpenFiles": [
+    "ISLP/Chapter4_Classification/PoissonRegression.md",
+    "Probabilidad/DistribucionPoisson.md",
+    "Probabilidad/DistribucionNormal.md",
+    "Probabilidad/Distribuciones.md",
+    "Probabilidad/DistribucionesMarginalCondicional.md",
+    "Probabilidad/DistribucionExponencial.md",
+    "Probabilidad/DistribucionGamma.md",
+    "ISLP/Chapter4_Classification/NaiveBayes.md",
+    "Probabilidad/ValorEsperado.md",
+>>>>>>> e8319f99e280243e45e348e59f89d921ee5ab66f
     "BatchGradientDescent.md",
     "ISLP/Chapter3_LinearRegression/MultipleLinearRegression.md",
     "ISLP/Chapter3_LinearRegression/SimpleLinearRegression.md",
     "GradientDescent.md",
     "ISLP/Chapter2_Intro/AssessingModelAccuracy.md",
-    "ISLP/Chapter4_Classification/NaiveBayes.md",
-    "Probabilidad/DistribucionPoisson.md",
     "ISLP/Chapter4_Classification/LinearDiscriminantAnalysis.md",
     "ISLP/Chapter4_Classification/QuadraticDiscriminantAnalysis.md",
     "ISLP/Chapter4_Classification/ClassificationOverview.md",
@@ -252,13 +265,13 @@
     "ISLP/Chapter4_Classification",
     "Imagenes/Heteroscedasticity.png",
     "Pasted image 20260810200935.png",
-    "Probabilidad/Varianza_DesviacionEstandar.md",
-    "Probabilidad/Covarianza_Correlacion.md",
-    "Estadística/MuestrasAleatorias.md",
     "ISLP/Chapter4_Classification",
     "Imagenes/Accuracy_vs_Interpretability.png",
+<<<<<<< HEAD
     "Probabilidad/ValorEsperado.md",
     "Probabilidad/VariableAleatoriaBernoulliBinomial.md",
+=======
+>>>>>>> e8319f99e280243e45e348e59f89d921ee5ab66f
     "ISLP.pdf"
   ]
 }
