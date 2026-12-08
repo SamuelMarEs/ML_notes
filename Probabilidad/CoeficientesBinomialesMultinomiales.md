@@ -1,3 +1,4 @@
+#probability #combinatorics
 ## Coeficientes Binomiales
 
 $$
@@ -40,4 +41,4 @@ $$
 $$
 En este coeficiente se basa la [[DistribucionMultinomial|distribución multinomial]].
 
-#probability #combinatorics
+

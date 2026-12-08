@@ -1,3 +1,4 @@
+#probability #combinatorics 
 $n$ = total de objetos, $K$ = objetos defectuosos, $r$ = muestra de $n$, $m$ = # defectuosos en $r$.
 
 **¿$P(r$ muestras con $m$ defectuosos)?**
@@ -22,4 +23,3 @@ $$
 P = \frac{\dbinom{G}{g} \cdot \dbinom{B}{b}}{\dbinom{N}{n}}
 $$
 
-#probability #combinatorics 

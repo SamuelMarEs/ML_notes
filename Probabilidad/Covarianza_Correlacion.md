@@ -1,3 +1,4 @@
+#probability #mean #variance 
 # Covarianza
 
 La covarianza es una métrica de [[ProbabilidadConjunta|probabilidad conjunta]].
@@ -34,4 +35,3 @@ $$ \text{Corr}(X,Y) = \frac{\text{Cov}(X,Y)}{\text{SD}(X)\,\text{SD}(Y)} = \frac
 
 Una propiedad es que $\text{Corr}(aX+b,\, cY+d) = \text{Corr}(X,Y)$.
 
-#probability #mean #variance 
