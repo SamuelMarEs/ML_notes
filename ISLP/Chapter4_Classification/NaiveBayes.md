@@ -1,5 +1,4 @@
 #classification #ISLP #statistics #ML #probability #variance #mean 
-
 Just like in [[LinearDiscriminantAnalysis|LDA]] and [[QuadraticDiscriminantAnalysis|QDA]], we use the [[TeoremaBayes|Bayes theorem]] to estimate a classifier.
 To use the Bayes theorem, we need to find estimates for $\pi_{k}=P(Y=k)$ and $f_{k}(x)=P(X=x|Y=k)$ in order to estimate $p_{k}(x)=P(Y=k|X=x)$. Estimating $\pi_{k}$ is simple and straightforward, as we can approximate it as the proportion of each class, but estimating $f_{k}(x)$ is a lot harder. In both LDA and QDA, we assumed $f_{k}$ to be the density function of a multivariate [[DistribucionNormal|Gaussian]] distribution, which is a strong assumption that greatly simplifies the problem.
 

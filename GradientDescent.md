@@ -47,7 +47,7 @@ The way the algorithm works can be summarized in the following four steps:
    
 2. **Calculate Gradient:** We compute the derivative $\nabla J$ of the cost function to determine the "slope" and the direction of increase.
    
-3. **Update:** Subtract a portion of the gradient (determined by the learning rate $\alpha$) from out current position/parameters.
+3. **Update:** Subtract a portion of the gradient (determined by the learning rate $\alpha$) from our current position/parameters.
    
 4. **Repeat:** We iterate the process until the values converge near the minimum error.
 
